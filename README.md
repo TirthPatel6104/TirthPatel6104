@@ -16,10 +16,10 @@ Coding agents forget everything between sessions. Substrate is a local-first MCP
 
 `Python` `MCP` `SQLite FTS5` `JSON-RPC`
 
-**17 tools · 58 tests · zero network calls by default**
+**27 MCP tools · 361 tests · 178-command safety regression corpus · zero network calls by default**
 
-### Forest Growth & Yield Analytics System
-Client project for the Ontario Ministry of Natural Resources and Forestry (Sept 2025 – Apr 2026). Stand-level basal-area growth models for 13 species and forest-unit groups on real inventory data, with a leakage-aware benchmark of 17 algorithms and conformal prediction intervals.
+### [Forest Growth & Yield Analytics System](https://github.com/TirthPatel6104/BA-growth-tool-public)
+Client project for the Ontario Ministry of Natural Resources and Forestry (Sept 2025 – Apr 2026). Stand-level basal-area growth models for 13 species and forest-unit groups on real inventory data, with a leakage-aware benchmark of 17 algorithms and conformal prediction intervals. The linked repository is the public edition, running on a synthetic dataset.
 
 `FastAPI` `SQLAlchemy 2.0` `React 19` `TypeScript` `PostgreSQL`
 
