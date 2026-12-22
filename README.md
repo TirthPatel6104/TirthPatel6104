@@ -5,11 +5,11 @@
 ## Selected work
 
 ### [ContextBridge](https://github.com/TirthPatel6104/ContextBridge)
-Your LLM memory shouldn't be locked inside one chat app. ContextBridge extracts memory from ChatGPT and Claude conversations, redacts secrets and PII, and renders prompts for any model, through a CLI, a local dashboard and a Chrome extension.
+Your LLM memory shouldn't be locked inside one chat app. ContextBridge extracts memory from ChatGPT and Claude conversations, redacts secrets and PII, and hands the next model only the parts that matter. It runs offline as a CLI, a local dashboard and a Chrome extension, or as a FastAPI service on PostgreSQL + pgvector, containerized for AWS and traced with OpenTelemetry.
 
-`Python` `Flask` `FAISS` `SQLite`
+`Python` `FastAPI` `PostgreSQL` `pgvector` `Docker` `AWS` `OpenTelemetry`
 
-**201 offline tests · 93.2% less injected context than the raw transcript · precision@3 76.7%, recall@3 93.3%, MRR 86.7% on its own eval suite**
+**297 tests · 92% coverage · golden retrieval harness gates CI (84 queries, MRR 82%) · pgvector HNSW query in 1.9 ms over 50k vectors at 0.99 recall**
 
 ### [Substrate](https://github.com/TirthPatel6104/substrate)
 Coding agents forget everything between sessions. Substrate is a local-first MCP server that gives them typed memory, hybrid FTS5 + vector recall, lease-locked task handoff between agents, and a deterministic command-safety gate with no LLM in the loop. Python standard library only.
@@ -29,12 +29,12 @@ Client project for the Ontario Ministry of Natural Resources and Forestry (Sept 
 
 | | |
 |---|---|
-| **Backend** | Python · FastAPI · Flask · SQLAlchemy · REST / OpenAPI · PostgreSQL · SQLite · SQL Server |
+| **Backend** | Python · FastAPI · Flask · SQLAlchemy · REST / OpenAPI · PostgreSQL + pgvector · SQLite · SQL Server |
 | **AI / LLM** | RAG · BM25 + embedding retrieval · FAISS · Model Context Protocol · OpenAI / Anthropic / Ollama · retrieval evals |
 | **ML** | scikit-learn · XGBoost · LightGBM · statsmodels · conformal prediction |
 | **Frontend** | React · TypeScript · Next.js · Vite · Tailwind |
-| **Quality** | pytest · Playwright · ruff · mypy · GitHub Actions · Docker · TDD |
-| **Also** | Java · C# · Bash |
+| **Quality** | pytest · Playwright · ruff · mypy · GitHub Actions · Docker · OpenTelemetry · TDD |
+| **Also** | AWS (App Runner, RDS, ECR) · Terraform · Java · C# · Bash |
 
 ## Contact
 [LinkedIn](https://www.linkedin.com/in/tirthpatel610)
